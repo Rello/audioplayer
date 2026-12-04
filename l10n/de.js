@@ -140,7 +140,7 @@ OC.L10N.register(
     "SONOS Playback" : "SONOS Wiedergabe",
     "Advanced Settings" : "Erweiterte Einstellungen",
     "Do you like this app?" : "Gefällt dir diese APP?",
-    "More information …" : "Weitere Informationen …",
+    "More information …" : "Weitere Informationen …",
     "Scanner Settings" : "Scannereinstellungen",
     "Search for audio files in" : "Suche nach Audio-Dateien ",
     "This setting specifies which folder is scanned for audio files. Without a selection, the whole data folder is scanned." : "Diese Einstellung legt fest, welcher Ordner nach Audiodateien durchsucht wird. Wird keine Auswahl getroffen, wird der gesamte Datenordner durchsucht.",
