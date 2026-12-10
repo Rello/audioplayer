@@ -20,6 +20,7 @@ OC.L10N.register(
     "Title" : "Amats",
     "Subtitle" : "Apakšvirsraksts",
     "Year" : "Gads",
+    "Length" : "Garums",
     "Copyright" : "Autortiesības",
     "Metadata" : "Metadati",
     "Remove" : "Noņemt",

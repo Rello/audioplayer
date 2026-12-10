@@ -16,6 +16,7 @@ OC.L10N.register(
     "Saved" : "Lagra",
     "Title" : "Tittel",
     "Year" : "År",
+    "Length" : "Lengd",
     "Remove" : "Fjern",
     "Close" : "Lukk",
     "OK" : "OK",
