@@ -55,7 +55,7 @@ OC.L10N.register(
     "Add selected tracks" : "Geselecteerde nummers toevoegen",
     "Select tracks to add to your playlist." : "Selecteer nummers om aan je afspeellijst toe te voegen.",
     "No matching tracks." : "Geen overeenkomende nummers.",
-    "Showing the first 100 tracks. Search to find more." : "De eerste 100 nummers worden getoond. Zoek om meer te vinden.",
+    "Showing the first 100 tracks. Search to find more." : "De eerste 100 nummers worden weergegeven. Zoek om meer te vinden.",
     "Could not add all tracks. Please try again." : "Kan niet alle nummers toevoegen. Probeer het opnieuw.",
     "Could not load your music. Close this dialog and try again." : "Kan je muziek niet laden. Sluit dit venster en probeer het opnieuw.",
     "Playback error" : "Afspeelfout",
