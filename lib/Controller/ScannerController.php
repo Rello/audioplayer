@@ -201,9 +201,18 @@ class ScannerController extends Controller
                         $duplicate_tracks .= $audio->getPath() . '<br />';
                         $this->iDublicate++;
                     }
-                } catch (getid3_exception $e) {
-                    $this->logger->error('getID3 error while building library: '. $e);
-                    continue;
+                } catch (\Throwable $e) {
+                    $this->logger->error('Error while building library for file ' . $audio->getPath() . ': ' . $e->getMessage(), ['app' => 'audioplayer']);
+                    $output->writeln("       Error processing " . $audio->getPath() . ": " . $e->getMessage(), OutputInterface::VERBOSITY_VERBOSE);
+                    $error_file .= $audio->getPath() . '<br />';
+                    $error_count++;
+                    if ($e instanceof \Doctrine\DBAL\Exception || $e instanceof \Doctrine\DBAL\DBALException) {
+                        try {
+                            $this->dbMapper->rollBack();
+                        } catch (\Throwable $ignored) {
+                        }
+                        $this->dbMapper->beginTransaction();
+                    }
                 }
 
                 if ($this->timeForUpdate()) {
@@ -221,10 +230,15 @@ class ScannerController extends Controller
                 if ($this->scanCancelled()) { break; }
 
                 $counter++;
-                $scanResult = $this->scanStream($stream, $output);
-                if ($scanResult === 'duplicate') {
-                    $duplicate_tracks .= $stream->getPath() . '<br />';
-                    $this->iDublicate++;
+                try {
+                    $scanResult = $this->scanStream($stream, $output);
+                    if ($scanResult === 'duplicate') {
+                        $duplicate_tracks .= $stream->getPath() . '<br />';
+                        $this->iDublicate++;
+                    }
+                } catch (\Throwable $e) {
+                    $this->logger->error('Error while processing stream ' . $stream->getPath() . ': ' . $e->getMessage(), ['app' => 'audioplayer']);
+                    $output->writeln("       Error processing " . $stream->getPath() . ": " . $e->getMessage(), OutputInterface::VERBOSITY_VERBOSE);
                 }
 
                 if ($this->timeForUpdate()) {
