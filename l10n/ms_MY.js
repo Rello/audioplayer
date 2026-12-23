@@ -3,8 +3,12 @@ OC.L10N.register(
     {
     "Play" : "Main",
     "Selected" : "Selected",
+    "Favorite" : "Kegemaran",
     "Pause" : "Jeda",
     "Are you sure?" : "Anda pasti?",
+    "Selection" : "Pilihan",
+    "Folders" : "Folder",
+    "Tags" : "Tag",
     "Saved" : "Disimpan",
     "Title" : "Judul",
     "Remove" : "Buang",
@@ -12,7 +16,10 @@ OC.L10N.register(
     "OK" : "OK",
     "Cancel" : "Batal",
     "URL" : "URL",
+    "Unknown" : "Tidak diketahui",
     "Favorites" : "Favorites",
+    "View" : "Lihat",
+    "More" : "Lagi",
     "Save" : "Save",
     "Settings" : "Tetapan"
 },
