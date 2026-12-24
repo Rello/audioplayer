@@ -3,11 +3,13 @@ OC.L10N.register(
     {
     "Selected" : "Seleccionado",
     "Favorite" : "Favorito",
+    "Options" : "Opciones",
     "Pause" : "Pausar",
     "Folders" : "Carpetas",
     "Tags" : "Etiquetas",
     "Saved" : "Guardado",
     "Title" : "Título",
+    "Length" : "Longitud",
     "Copyright" : "Derechos de autor",
     "Remove" : "Eliminar",
     "Close" : "Close",
@@ -16,6 +18,7 @@ OC.L10N.register(
     "URL" : "URL",
     "Unknown" : "Desconocido",
     "Favorites" : "Favoritos",
+    "View" : "Ver",
     "Save" : "Save",
     "Settings" : "Configuraciones "
 },

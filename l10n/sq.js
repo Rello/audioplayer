@@ -16,6 +16,7 @@ OC.L10N.register(
     "Saved" : "Ruajtur",
     "Title" : "Titulli",
     "Subtitle" : "Nëntitull",
+    "Length" : "Gjatësia",
     "Copyright" : "Të drejta kopjimi",
     "Remove" : "Hiq",
     "Close" : "Mbylleni",

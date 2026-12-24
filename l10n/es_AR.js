@@ -16,6 +16,7 @@ OC.L10N.register(
     "Saved" : "Guardado",
     "Title" : "Título",
     "Year" : "Año",
+    "Length" : "Longitud",
     "Copyright" : "Derechos de autor",
     "Remove" : "Borrar",
     "Close" : "Cerrar",

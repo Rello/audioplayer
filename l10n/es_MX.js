@@ -25,6 +25,7 @@ OC.L10N.register(
     "Album Artist" : "Artista del álbum",
     "Album" : "Álbum",
     "Year" : "Año",
+    "Length" : "Longitud",
     "Copyright" : "Derechos de autor",
     "Remove" : "Eliminar",
     "Close" : "Cerrar",
