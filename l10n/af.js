@@ -2,10 +2,12 @@ OC.L10N.register(
     "audioplayer",
     {
     "Favorite" : "Gunsteling",
+    "Options" : "Opsies",
     "Folders" : "Vouers",
     "Tags" : "Etikette",
     "Saved" : "Bewaar",
     "Title" : "Titel",
+    "Length" : "Lengte",
     "Remove" : "Verwyder",
     "Close" : "Close",
     "OK" : "OK",
