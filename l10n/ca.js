@@ -67,7 +67,7 @@ OC.L10N.register(
     "Saved" : "Desat",
     "Invalid path!" : "El camí no és vàlid!",
     "Reset library" : "Reinicia la biblioteca",
-    "All library entries will be deleted!" : "Es suprimiran les entrades de la biblioteca!",
+    "All library entries will be deleted!" : "Se suprimiran totes les entrades de la biblioteca!",
     "Resetting finished!" : "La reinicialització ha acabat!",
     "Scanning was cancelled." : "S'ha cancel·lat l'escaneig.",
     "An error occurred while scanning." : "S'ha produït un error durant l'escaneig.",
