@@ -94,7 +94,7 @@ OC.L10N.register(
     "Available Audio Player Add-Ons:" : "Complements de l'Audio Player disponibles:",
     "SONOS playback" : "Reproducció SONOS",
     "Close" : "Tanca",
-    "OK" : "OK",
+    "OK" : "D'acord",
     "Cancel" : "Cancel·la",
     "URL" : "URL",
     "Sorting Playlist success! Playlist reloaded!" : "Ordenació de la llista de reproducció amb èxit! S'ha tornat a carregar!",
