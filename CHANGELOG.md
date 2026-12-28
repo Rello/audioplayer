@@ -1,6 +1,10 @@
 # Changelog
 All notable changes to the Audio Player project will be documented in this file.
 
+## Unreleased
+### Fixed
+- reset the elapsed and total time display when playback is moved back to 0:00 or a new track is loading
+
 ## 4.0.0 - 2026-09-27
 ### Changed
 - Complete interface redesign with permanent library navigation, refreshed cover and list views, streamlined playlists, and a new player and sidebar layout
