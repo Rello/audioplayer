@@ -337,15 +337,10 @@ OCA.Audioplayer.Player = {
     initProgressBar: function () {
         let player = OCA.Audioplayer.Player.html5Audio;
         let canvas = document.getElementById('progressBar');
-        if (player.currentTime !== 0) {
-            document.getElementById('startTime').textContent =
-                OCA.Audioplayer.Player.formatSecondsToTime(player.currentTime);
-            document.getElementById('endTime').textContent =
-                OCA.Audioplayer.Player.formatSecondsToTime(player.duration);
-        } else {
-            // document.getElementById('startTime').innerHTML = t('audioplayer', 'loading');
-            // document.getElementById('endTime').innerHTML = '';
-        }
+        document.getElementById('startTime').textContent =
+            OCA.Audioplayer.Player.formatSecondsToTime(player.currentTime);
+        document.getElementById('endTime').textContent =
+            OCA.Audioplayer.Player.formatSecondsToTime(player.duration);
 
         const seek = document.getElementById('playerSeek');
         const duration = Number.isFinite(player.duration) ? player.duration : 0;
